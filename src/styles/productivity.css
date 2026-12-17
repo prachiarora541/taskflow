@@ -1,0 +1,909 @@
+.app-shell {
+  display: grid;
+  grid-template-columns: 238px minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.sidebar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  height: 100vh;
+  min-height: 620px;
+  flex-direction: column;
+  padding: 25px 15px 16px;
+  border-right: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 10px;
+  margin-bottom: 34px;
+  font: 700 20px "Space Grotesk";
+  letter-spacing: -0.8px;
+}
+
+.sidebar-brand > span:last-child > span {
+  color: var(--primary);
+}
+
+.sidebar-brand-mark {
+  display: grid;
+  width: 31px;
+  height: 31px;
+  place-items: center;
+  border-radius: 10px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 15px;
+}
+
+.sidebar-section-label {
+  padding: 0 12px;
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.15px;
+  text-transform: uppercase;
+}
+
+.sidebar-nav {
+  display: grid;
+  gap: 3px;
+}
+
+.sidebar-nav a {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-height: 40px;
+  padding: 0 12px;
+  border-radius: 9px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+  transition: color 0.18s ease, background 0.18s ease;
+}
+
+.sidebar-nav a:hover,
+.sidebar-nav a.active {
+  color: var(--text);
+  background: var(--surface-2);
+}
+
+.sidebar-nav a.active svg {
+  color: var(--primary);
+}
+
+.tools-label {
+  margin-top: 28px;
+}
+
+.sidebar-spacer {
+  flex: 1;
+}
+
+.sidebar-bottom {
+  padding-top: 13px;
+  border-top: 1px solid var(--border);
+}
+
+.sidebar-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 8px 0;
+  margin-top: 11px;
+  border-top: 1px solid var(--border);
+}
+
+.sidebar-user-copy {
+  display: grid;
+  min-width: 0;
+  gap: 3px;
+}
+
+.sidebar-user-copy strong {
+  overflow: hidden;
+  color: var(--text);
+  font-size: 11px;
+  text-overflow: ellipsis;
+}
+
+.sidebar-user-copy small {
+  color: var(--muted);
+  font-size: 9px;
+}
+
+.workspace-main {
+  min-width: 0;
+}
+
+.route-loading {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.main {
+  max-width: none;
+  padding: 34px clamp(22px, 3.4vw, 52px) 60px;
+}
+
+.productivity-strip {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 14px 18px;
+  margin-top: 14px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.productivity-highlight {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: max-content;
+}
+
+.productivity-icon {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 10px;
+  color: #d57b47;
+  background: color-mix(in srgb, #f3a978 18%, var(--surface));
+}
+
+.productivity-icon.points {
+  color: var(--primary);
+  background: color-mix(in srgb, var(--primary) 12%, var(--surface));
+}
+
+.productivity-highlight > span:last-child {
+  display: grid;
+  gap: 3px;
+}
+
+.productivity-highlight strong {
+  font-size: 12px;
+}
+
+.productivity-highlight small {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.productivity-strip > p {
+  margin: 0 0 0 auto;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+  text-align: right;
+}
+
+.dashboard-insights {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 15px;
+  margin: 17px 0 26px;
+}
+
+.insight-panel {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.weekly-panel {
+  grid-row: span 2;
+}
+
+.panel-title > div .overline {
+  margin: 0 0 5px;
+}
+
+.panel-title > div h2 {
+  margin: 0;
+}
+
+.panel-title a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--primary);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.weekly-chart {
+  display: grid;
+  height: 150px;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 13px;
+  align-items: end;
+  padding-top: 20px;
+}
+
+.weekly-day {
+  display: grid;
+  height: 100%;
+  grid-template-rows: 15px 1fr 16px;
+  justify-items: center;
+  gap: 7px;
+}
+
+.weekly-day > span,
+.weekly-day small {
+  color: var(--muted);
+  font-size: 9px;
+}
+
+.weekly-bar-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 7px;
+  background: var(--surface-2);
+}
+
+.weekly-bar-track i {
+  display: block;
+  width: min(28px, 68%);
+  min-height: 3px;
+  border-radius: 6px 6px 2px 2px;
+  background: linear-gradient(180deg, var(--primary), color-mix(in srgb, var(--primary) 62%, var(--accent)));
+  transition: height 0.25s ease;
+}
+
+.today-task,
+.activity-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.today-task:last-child,
+.activity-item:last-child {
+  border-bottom: 0;
+}
+
+.today-task > span:last-child,
+.activity-item > span:last-child {
+  display: grid;
+  gap: 4px;
+  color: var(--text);
+  font-size: 11px;
+}
+
+.today-task small,
+.activity-item small {
+  color: var(--muted);
+  font-size: 9px;
+}
+
+.today-task-dot,
+.activity-dot {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 8px;
+  margin-top: 4px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+.today-task-dot.high {
+  background: var(--danger);
+}
+
+.today-task-dot.medium {
+  background: var(--warning);
+}
+
+.today-task-dot.low {
+  background: var(--success);
+}
+
+.activity-dot {
+  width: 7px;
+  height: 7px;
+  flex-basis: 7px;
+  background: var(--primary);
+}
+
+.empty-state {
+  margin: 12px 0 2px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.toast-undo {
+  padding: 3px 4px;
+  color: #fff;
+  background: transparent;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.subtask-editor {
+  display: grid;
+  gap: 8px;
+}
+
+.subtask-edit-row,
+.subtask-add-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.subtask-edit-row {
+  min-height: 34px;
+  justify-content: space-between;
+  padding-left: 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 11px;
+}
+
+.subtask-edit-row .icon-button {
+  width: 30px;
+  height: 30px;
+  color: var(--muted);
+  border: 0;
+  background: transparent;
+}
+
+.subtask-add-row input {
+  min-width: 0;
+}
+
+.subtask-add-row .secondary-button {
+  flex: 0 0 auto;
+}
+
+.task-subtask-progress {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 9px;
+  margin: -4px 0 12px;
+  color: var(--muted);
+  font-size: 9px;
+}
+
+.task-subtask-progress > div {
+  height: 4px;
+  overflow: hidden;
+  border-radius: 5px;
+  background: var(--surface-2);
+}
+
+.task-subtask-progress i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--success);
+}
+
+.calendar-panel,
+.focus-panel,
+.focus-side-card {
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.calendar-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.calendar-toolbar h2 {
+  margin: 0 0 5px;
+  font-size: 20px;
+}
+
+.calendar-toolbar p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.calendar-nav {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.calendar-nav .secondary-button {
+  min-height: 36px;
+  padding: 0 11px;
+  font-size: 11px;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  border-top: 1px solid var(--border);
+  border-left: 1px solid var(--border);
+}
+
+.calendar-weekday {
+  padding: 10px 7px;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.calendar-day {
+  display: flex;
+  min-width: 0;
+  min-height: 84px;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+  padding: 7px;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  text-align: left;
+  transition: background 0.15s ease;
+}
+
+.calendar-day:hover,
+.calendar-day.selected {
+  background: color-mix(in srgb, var(--primary) 8%, var(--surface));
+}
+
+.calendar-day.outside {
+  color: var(--muted);
+  background: color-mix(in srgb, var(--surface-2) 45%, var(--surface));
+}
+
+.calendar-day.today .calendar-day-number {
+  display: grid;
+  width: 23px;
+  height: 23px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+}
+
+.calendar-day-number {
+  align-self: flex-start;
+  padding: 3px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.calendar-task-dot {
+  overflow: hidden;
+  padding: 4px 5px;
+  border-radius: 4px;
+  color: var(--text);
+  background: color-mix(in srgb, var(--primary) 12%, var(--surface));
+  font-size: 9px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.calendar-task-dot.done {
+  color: var(--success);
+  background: color-mix(in srgb, var(--success) 12%, var(--surface));
+}
+
+.calendar-more {
+  color: var(--muted);
+  font-size: 8px;
+}
+
+.calendar-agenda {
+  padding-top: 23px;
+}
+
+.calendar-agenda .panel-title {
+  margin-bottom: 12px;
+}
+
+.calendar-agenda .panel-title h2 {
+  font-size: 17px;
+}
+
+.calendar-agenda .panel-title > span {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.agenda-task {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 3px;
+  border-top: 1px solid var(--border);
+  color: var(--primary);
+}
+
+.agenda-task > span:nth-child(2) {
+  display: grid;
+  flex: 1;
+  gap: 4px;
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.agenda-task small {
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 400;
+}
+
+.agenda-task .status-chip {
+  font-size: 8px;
+}
+
+.focus-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(220px, 0.7fr);
+  gap: 16px;
+}
+
+.focus-panel {
+  display: grid;
+  justify-items: center;
+  padding: 27px;
+}
+
+.focus-mode-switch {
+  display: flex;
+  padding: 4px;
+  border-radius: 10px;
+  background: var(--surface-2);
+}
+
+.focus-mode-switch button {
+  padding: 9px 13px;
+  border-radius: 7px;
+  color: var(--muted);
+  background: transparent;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.focus-mode-switch button.selected {
+  color: var(--text);
+  background: var(--surface);
+  box-shadow: 0 2px 6px #0000000c;
+}
+
+.focus-clock {
+  display: grid;
+  place-items: center;
+  margin: 25px 0 15px;
+}
+
+.focus-ring {
+  display: flex;
+  width: 220px;
+  height: 220px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 10px solid var(--surface);
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--surface) 67%, transparent 68%), conic-gradient(var(--primary) var(--focus-progress), var(--surface-2) 0);
+  box-shadow: 0 0 0 1px var(--border), var(--shadow);
+  color: var(--primary);
+}
+
+.focus-ring strong {
+  color: var(--text);
+  font: 700 42px "Space Grotesk";
+  letter-spacing: -2px;
+}
+
+.focus-ring span {
+  color: var(--muted);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.focus-encouragement {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+  text-align: center;
+}
+
+.focus-actions {
+  display: flex;
+  gap: 9px;
+  margin-top: 18px;
+}
+
+.focus-side-card {
+  align-self: start;
+  padding: 22px;
+}
+
+.focus-side-icon {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  margin-bottom: 20px;
+  border-radius: 11px;
+  color: var(--primary);
+  background: color-mix(in srgb, var(--primary) 13%, var(--surface));
+}
+
+.focus-side-card .overline {
+  margin-bottom: 9px;
+}
+
+.focus-side-card > strong {
+  display: block;
+  font: 700 38px "Space Grotesk";
+}
+
+.focus-side-card > span:not(.focus-side-icon) {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.focus-tip {
+  padding: 14px;
+  margin-top: 22px;
+  border-radius: 10px;
+  background: var(--surface-2);
+}
+
+.focus-tip b {
+  font-size: 10px;
+}
+
+.focus-tip p {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.analytics-week {
+  display: grid;
+  height: 165px;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 11px;
+  align-items: end;
+  padding-top: 15px;
+}
+
+.analytics-week > div {
+  display: grid;
+  height: 100%;
+  grid-template-rows: 14px 1fr 14px;
+  justify-items: center;
+  gap: 6px;
+}
+
+.analytics-week span,
+.analytics-week small {
+  color: var(--muted);
+  font-size: 9px;
+}
+
+.analytics-week i {
+  display: flex;
+  width: 100%;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 6px;
+  background: var(--surface-2);
+}
+
+.analytics-week b {
+  width: min(25px, 65%);
+  min-height: 3px;
+  border-radius: 5px 5px 1px 1px;
+  background: var(--primary);
+}
+
+.overdue-metric {
+  color: var(--danger);
+}
+
+.analytics-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.setting-select select {
+  width: auto;
+  min-width: 100px;
+}
+
+.detail-subtasks {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.detail-subtasks .panel-title {
+  margin-bottom: 9px;
+}
+
+.detail-subtasks .panel-title h2 {
+  font-size: 15px;
+}
+
+.detail-subtasks .panel-title > span {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.detail-subtask {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 0;
+  color: var(--text);
+  font-size: 12px;
+}
+
+.detail-subtask input {
+  width: 15px;
+  height: 15px;
+  accent-color: var(--primary);
+}
+
+.detail-subtask.complete span {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 1050px) {
+  .app-shell {
+    grid-template-columns: 205px minmax(0, 1fr);
+  }
+
+  .dashboard-insights {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .weekly-panel {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 850px) {
+  .app-shell {
+    display: block;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .dashboard-insights,
+  .focus-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .weekly-panel {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 560px) {
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .main {
+    padding: 22px 14px 42px;
+  }
+
+  .productivity-strip {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 13px;
+    padding: 14px;
+  }
+
+  .productivity-strip > p {
+    margin: 0;
+    text-align: left;
+  }
+
+  .insight-panel,
+  .calendar-panel,
+  .focus-panel {
+    padding: 16px;
+  }
+
+  .calendar-day {
+    min-height: 62px;
+    padding: 4px;
+  }
+
+  .calendar-weekday {
+    padding: 8px 2px;
+    font-size: 8px;
+  }
+
+  .calendar-task-dot {
+    padding: 3px;
+    font-size: 7px;
+  }
+
+  .calendar-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .calendar-nav {
+    align-self: flex-end;
+  }
+
+  .agenda-task .status-chip {
+    display: none;
+  }
+
+  .focus-ring {
+    width: 190px;
+    height: 190px;
+  }
+
+  .focus-ring strong {
+    font-size: 36px;
+  }
+
+  .focus-mode-switch button {
+    padding: 8px;
+    font-size: 9px;
+  }
+}

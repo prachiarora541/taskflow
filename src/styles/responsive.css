@@ -1,0 +1,186 @@
+@media (max-width: 850px) {
+  .main {
+    padding: 22px 18px;
+  }
+
+  .topbar {
+    min-height: 160px;
+  }
+
+  .topbar {
+    margin-bottom: 28px;
+  }
+
+  .board {
+    grid-template-columns: repeat(3, minmax(270px, 1fr));
+    overflow-x: auto;
+    margin-right: -18px;
+    padding-right: 18px;
+    padding-bottom: 10px;
+  }
+
+  .column {
+    min-height: 450px;
+  }
+}
+
+@media (max-width: 560px) {
+  .topbar {
+    min-height: auto;
+    padding: 22px 19px;
+    border-radius: 17px;
+  }
+
+  .topbar h1 {
+    font-size: clamp(27px, 8vw, 35px);
+  }
+
+  .welcome-progress {
+    width: 68px;
+    height: 68px;
+    margin: 0 0 0 8px;
+    font-size: 8px;
+  }
+
+  .welcome-progress-value {
+    font-size: 19px;
+  }
+
+  .progress-panel {
+    padding: 20px 17px;
+  }
+
+  .stat-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .stat {
+    min-width: 0;
+    padding: 9px 7px;
+  }
+
+  .stat strong {
+    font-size: 16px;
+  }
+
+  .stat small {
+    font-size: 9px;
+  }
+
+  .stat-dot {
+    display: none;
+  }
+
+  .toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .primary-button {
+    min-height: 42px;
+  }
+
+  .analytics-grid,
+  .chart-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-facts {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .setting-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 850px) {
+  .navbar {
+    justify-content: space-between;
+    min-height: 62px;
+  }
+
+  .mobile-menu-button {
+    display: grid;
+  }
+
+  .main-nav,
+  .navbar > .global-search,
+  .profile-area {
+    display: none;
+  }
+
+  .mobile-menu {
+    position: fixed;
+    top: 62px;
+    left: 0;
+    right: 0;
+    z-index: 11;
+    display: grid;
+    gap: 4px;
+    padding: 14px 18px 20px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    animation: dropdown 0.2s ease;
+  }
+
+  .mobile-menu .global-search {
+    width: 100%;
+    margin: 0 0 8px;
+  }
+
+  .mobile-menu a,
+  .mobile-menu button {
+    padding: 12px;
+    background: none;
+    border: 0;
+    text-align: left;
+  }
+
+  .mobile-menu button {
+    color: #bd6157;
+  }
+}
+
+@media (max-width: 560px) {
+  .page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .page-nav {
+    width: 100%;
+  }
+
+  .page-nav .secondary-button {
+    flex: 1;
+  }
+
+  .profile-panel {
+    padding: 20px;
+  }
+
+  .profile-hero {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .profile-hero .primary-button {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .profile-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 850px) {
+  .main {
+    padding: 22px 18px;
+  }
+}

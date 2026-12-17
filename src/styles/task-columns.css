@@ -1,0 +1,84 @@
+.column {
+  min-height: 390px;
+  padding: 14px;
+  background: var(--surface-2);
+  border: 1px solid transparent;
+  border-radius: 15px;
+
+  transition:
+    background 0.2s,
+    border 0.2s;
+}
+
+.column.drag-target {
+  border-color: var(--primary);
+  background: color-mix(in srgb, var(--primary) 10%, var(--surface-2));
+}
+
+.column-head {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 3px 3px 14px;
+}
+
+.column-head h2 {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: -0.3px;
+}
+
+.column-head > span {
+  display: grid;
+  place-items: center;
+  min-width: 21px;
+  height: 21px;
+  padding: 0 5px;
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.column-icon {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+}
+
+.column-icon.red {
+  color: var(--danger);
+  background: color-mix(in srgb, var(--danger) 14%, var(--surface));
+}
+
+.column-icon.yellow {
+  color: var(--warning);
+  background: color-mix(in srgb, var(--warning) 16%, var(--surface));
+}
+
+.column-icon.green {
+  color: var(--success);
+  background: color-mix(in srgb, var(--success) 15%, var(--surface));
+}
+
+.task-list {
+  display: grid;
+  gap: 11px;
+}
+
+.empty-column {
+  display: grid;
+  place-items: center;
+  gap: 7px;
+  min-height: 110px;
+  color: var(--muted);
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  font-size: 11px;
+}
+
+.empty-column .text-link {
+  font-size: 11px;
+}

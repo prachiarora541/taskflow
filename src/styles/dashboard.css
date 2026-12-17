@@ -1,0 +1,355 @@
+.topbar {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 184px;
+  padding: clamp(24px, 4vw, 40px);
+  margin-bottom: 26px;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--primary) 18%, var(--border));
+  border-radius: 22px;
+  background:
+    radial-gradient(
+      circle at 84% 20%,
+      color-mix(in srgb, var(--accent) 22%, transparent),
+      transparent 18rem
+    ),
+    linear-gradient(
+      120deg,
+      color-mix(in srgb, var(--primary) 10%, var(--surface)),
+      var(--surface) 72%
+    );
+  box-shadow: var(--shadow);
+}
+
+.topbar > div {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+}
+
+.dashboard-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 11px;
+  margin-bottom: 15px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted);
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.dashboard-date svg {
+  color: var(--primary);
+}
+
+.topbar h1 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 10px;
+  font-size: clamp(28px, 3.5vw, 43px);
+}
+
+.welcome-sparkle {
+  color: var(--accent);
+  fill: color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
+.topbar .subtitle {
+  max-width: 480px;
+  margin-bottom: 0;
+}
+
+.welcome-progress {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  gap: 2px;
+  width: 96px;
+  height: 96px;
+  margin: 0 2.5% 0 24px;
+  border: 1px solid color-mix(in srgb, var(--primary) 30%, var(--border));
+  border-radius: 50%;
+  color: var(--muted);
+  background: color-mix(in srgb, var(--surface) 75%, transparent);
+  box-shadow:
+    0 0 0 8px color-mix(in srgb, var(--primary) 6%, transparent),
+    0 12px 30px color-mix(in srgb, var(--primary) 12%, transparent);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.welcome-progress-value {
+  align-self: end;
+  color: var(--primary);
+  font: 700 25px "Space Grotesk";
+}
+
+.progress-panel {
+  padding: 28px 30px 26px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background:
+    linear-gradient(
+      145deg,
+      color-mix(in srgb, var(--primary) 5%, var(--surface)),
+      var(--surface) 55%
+    );
+  box-shadow: var(--shadow-raised);
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.section-heading .overline {
+  margin: 0 0 9px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.percent {
+  color: var(--primary);
+  font: 700 31px "Space Grotesk";
+}
+
+.percent small {
+  font-size: 16px;
+}
+
+.progress-track,
+.preview-progress {
+  height: 10px;
+  overflow: hidden;
+  background: var(--surface-2);
+  border-radius: 999px;
+  margin: 22px 0 23px;
+}
+
+.progress-track span,
+.preview-progress span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  border-radius: 999px;
+  transition: width 0.7s ease;
+}
+
+.stat-row {
+  display: flex;
+  gap: clamp(16px, 5vw, 62px);
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 96px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--surface) 80%, transparent);
+}
+
+.stat-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+.stat-dot.red {
+  background: var(--danger);
+}
+
+.stat-dot.yellow {
+  background: var(--warning);
+}
+
+.stat-dot.green {
+  background: var(--success);
+}
+
+.stat div {
+  display: grid;
+  gap: 3px;
+}
+
+.stat strong {
+  font: 700 18px "Space Grotesk";
+}
+
+.stat small {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 12px;
+  margin: 30px 0 13px;
+}
+
+.search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  padding: 0 13px;
+  color: var(--muted);
+}
+
+.search-wrap input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  color: var(--text);
+  background: none;
+  padding: 12px 0;
+  font-size: 13px;
+}
+
+.search-wrap button {
+  background: none;
+  color: var(--muted);
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+}
+
+.select-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 112px;
+  height: 32px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 0 9px;
+  border-radius: 9px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.select-wrap svg {
+  margin-left: auto;
+}
+
+.select-wrap select {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(230px, 1fr));
+  gap: 17px;
+  align-items: start;
+  margin-top: 4px;
+}
+
+.no-results {
+  display: grid;
+  justify-items: center;
+  gap: 9px;
+  min-height: 260px;
+  padding: 52px 20px;
+  color: var(--muted);
+  background: var(--surface-2);
+  border: 1px dashed var(--border);
+  border-radius: 11px;
+  text-align: center;
+}
+
+.no-results svg {
+  color: var(--primary);
+}
+
+.no-results strong {
+  color: var(--text);
+  font: 600 18px "Space Grotesk";
+}
+
+.no-results span {
+  font-size: 12px;
+}
+
+.no-results .primary-button {
+  margin-top: 8px;
+}
+
+.toast {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 16px;
+  background: var(--primary-dark);
+  color: #fff;
+  border-radius: 7px;
+  box-shadow: var(--shadow);
+  font-size: 13px;
+  animation: rise 0.25s ease;
+  z-index: 10;
+}
+
+.bulk-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 16px;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.bulk-toolbar strong {
+  margin-right: auto;
+  font-size: 12px;
+}
+
+.bulk-toolbar .secondary-button,
+.bulk-toolbar .danger-button {
+  min-height: 34px;
+  padding: 8px 10px;
+  font-size: 11px;
+}
+
+.task-select {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  margin-right: 2px;
+}
+
+.task-select input {
+  width: 14px;
+  height: 14px;
+  accent-color: var(--primary);
+}

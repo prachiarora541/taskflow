@@ -1,0 +1,128 @@
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin: 34px 0 17px;
+}
+
+.metric-card {
+  display: grid;
+  gap: 10px;
+  color: var(--primary);
+  min-height: 150px;
+  align-content: space-between;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+
+.metric-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-raised);
+}
+
+.metric-card strong {
+  color: var(--text);
+  font: 700 31px "Space Grotesk";
+}
+
+.metric-card span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.metric-card.accent {
+  background:
+    radial-gradient(circle at 100% 0, #ffffff24, transparent 55%),
+    var(--primary);
+  color: var(--accent);
+}
+
+.metric-card.accent strong,
+.metric-card.accent span {
+  color: white;
+}
+
+.metric-card.pending-metric {
+  color: var(--danger);
+}
+
+.metric-card.progress-metric {
+  color: var(--warning);
+}
+
+.metric-card.completed-metric {
+  color: var(--success);
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.panel-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  color: var(--primary);
+}
+
+.panel-title h2 {
+  margin: 0;
+  color: var(--text);
+  font-size: 16px;
+}
+
+.bar-row {
+  display: grid;
+  grid-template-columns: 80px 1fr 20px;
+  align-items: center;
+  gap: 10px;
+  margin: 14px 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.bar-row div {
+  height: 9px;
+  background: var(--surface-2);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bar-row i {
+  display: block;
+  height: 100%;
+  background: var(--primary);
+  border-radius: 10px;
+}
+
+.bar-row b {
+  color: var(--text);
+}
+
+.analytics-controls {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  margin: 18px 0;
+}
+
+.analytics-controls label {
+  display: grid;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.analytics-controls select {
+  min-height: 38px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  padding: 8px 10px;
+}

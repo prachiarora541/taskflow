@@ -1,0 +1,10 @@
+.metric-card,
+.chart-panel,
+.settings-panel,
+.detail-panel {
+  padding: 25px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
